@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CSS Akademi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;height:100vh;display:flex;flex-direction:column;background:#222}
+.ust{background:#2457d6;color:white;padding:10px 18px;display:flex;align-items:center;gap:14px}
+.ust h1{margin:0;font-size:22px;flex:1}
+.ust a{color:white;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:16px;text-decoration:none;font-size:14px}
+.ana{flex:1;display:flex;min-height:0}
+.yan{width:260px;background:#111;overflow-y:auto;padding:8px;flex:none}
+.mk{display:block;color:#ddd;text-decoration:none;padding:9px 11px;border-radius:10px;font-size:14px;margin-bottom:4px;background:#1d1d1d;border-left:5px solid #444}
+.mk b{color:#ffd23f}
+.mk:hover,.mk.sec{background:#333;border-left-color:orange;color:white}
+.plan{border-left-color:#5bb5a2}
+iframe{flex:1;border:0;background:white;min-width:0}
+@media(max-width:800px){.ana{flex-direction:column}.yan{width:100%;height:150px}}
+</style></head><body>
+<div class="ust"><h1>🎓 CSS Akademi</h1><a href="plan.html" target="icerik">☰ Ders Planı</a><a href="#" id="tam">⤢ Bu sayfayı yeni sekmede aç</a></div>
+<div class="ana"><nav class="yan"><a href="plan.html" target="icerik" class="mk plan"><b>Ders Planı</b><br>14 haftalık konu sırası</a>
+<a href="moduller/m01-giris/giris.html" target="icerik" class="mk"><b>Modül 1</b><br>CSS&#x27;e Giriş ve Seçiciler</a>
+<a href="moduller/m02-temel/css.html" target="icerik" class="mk"><b>Modül 2</b><br>Temel Özellikler (renk, kutu, float, hover)</a>
+<a href="moduller/m03-arkaplan-kutu/css2.html" target="icerik" class="mk"><b>Modül 3</b><br>Arka Plan, Boşluk Yazımı, Box Model, Display</a>
+<a href="moduller/m04-yazi-efekt/css3.html" target="icerik" class="mk"><b>Modül 4</b><br>Yazı, Gradient, Gölge, Overflow, z-index</a>
+<a href="moduller/m05-position/position.html" target="icerik" class="mk"><b>Modül 5</b><br>Position</a>
+<a href="moduller/m06-flex/css4.html" target="icerik" class="mk"><b>Modül 6</b><br>Flexbox</a>
+<a href="moduller/m07-grid/css5.html" target="icerik" class="mk"><b>Modül 7</b><br>Grid</a>
+<a href="moduller/m08-animasyon/animasyon.html" target="icerik" class="mk"><b>Modül 8</b><br>Geçiş ve Animasyon</a>
+<a href="moduller/m09-duyarli/duyarli.html" target="icerik" class="mk"><b>Modül 9</b><br>Duyarlı Tasarım</a>
+<a href="moduller/m10-projeler/fatih/fatih.html" target="icerik" class="mk"><b>Proje 1</b><br>Fatih Sultan Mehmet Sayfası (cevaplı)</a>
+<a href="moduller/m10-projeler/fatih/fatih-ogrenci.html" target="icerik" class="mk"><b>Proje 1</b><br>Fatih Sultan Mehmet Sayfası (öğrenci, soruları çöz)</a>
+<a href="moduller/m10-projeler/manco/manco.html" target="icerik" class="mk"><b>Proje 2</b><br>Barış Manço Sayfası (float düzeni)</a>
+<a href="moduller/m10-projeler/sinav/css-sinavi.html" target="icerik" class="mk"><b>Sınav</b><br>Karışık CSS Online Sınavı</a>
+</nav><iframe name="icerik" src="plan.html" title="İçerik"></iframe></div>
+<script>
+var f=document.querySelector('iframe'),ls=document.querySelectorAll('.mk');
+for(var i=0;i<ls.length;i++)ls[i].onclick=function(){for(var j=0;j<ls.length;j++)ls[j].className=ls[j].className.replace(' sec','');this.className+=' sec';};
+document.getElementById('tam').onclick=function(e){e.preventDefault();window.open(f.contentWindow.location.href,'_blank');};
+</script></body></html>

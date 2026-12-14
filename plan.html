@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Ders Planı</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fbf4e6;
+            color: #222
+        }
+
+        .kap {
+            max-width: 980px;
+            margin: auto;
+            padding: 20px
+        }
+
+        h1 {
+            background: #2457d6;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            border-radius: 14px;
+            margin-top: 0
+        }
+
+        .giris {
+            background: white;
+            border: 3px solid black;
+            border-radius: 14px;
+            padding: 6px 20px
+        }
+
+        .hafta {
+            background: white;
+            border: 3px solid black;
+            border-radius: 14px;
+            margin: 18px 0;
+            padding: 0 18px 14px
+        }
+
+        .hafta h2 {
+            background: black;
+            color: white;
+            margin: 0 -18px 12px;
+            padding: 10px 18px;
+            border-radius: 10px 10px 0 0
+        }
+
+        .no {
+            background: orange;
+            color: black;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-right: 8px;
+            font-size: 16px
+        }
+
+        .hedef {
+            background: #e3f6e3;
+            padding: 8px 12px;
+            border-left: 6px solid green
+        }
+
+        .neden {
+            background: #fff3cd;
+            padding: 8px 12px;
+            border-left: 6px solid orange
+        }
+
+        ul {
+            columns: 2;
+            column-gap: 30px
+        }
+
+        li {
+            margin-bottom: 5px
+        }
+
+        small {
+            color: #777
+        }
+
+        a {
+            color: #2457d6
+        }
+
+        .ozet {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px
+        }
+
+        .ozet a {
+            background: #222;
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 20px
+        }
+
+        @media(max-width:700px) {
+            ul {
+                columns: 1
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="kap">
+        <h1>11A Sınıfı CSS Ders Planı: Sıfırdan Sayfa Tasarımına</h1>
+        <div class="giris">
+            <p><b>Nasıl kullanılır?</b> Aşağıda konular, 14 haftaya bölündü. Her konuya tıklayınca ilgili ders
+                sayfasının o bölümüne gidilir. Position, Flex, Grid, Geçiş/Animasyon ve Duyarlı Tasarım derslerinin en
+                başında <b>etkileşimli bir laboratuvar</b> vardır; düğmelere basarak kodun sonucunu anında görür. Seçici
+                dersinde de seçici laboratuvarı vardır.</p>
+            <p><b>Dersin mantığı:</b> önce yazım ve seçiciler, sonra tek tek özellikler (renk, yazı, kutu, arka plan),
+                sonra yerleşim (display, float, position, flex, grid), en son hareket ve duyarlılık.</p>
+            <p class="ozet"><a href="#h1">1. Hafta</a><a href="#h2">2. Hafta</a><a href="#h3">3. Hafta</a><a
+                    href="#h4">4. Hafta</a><a href="#h5">5. Hafta</a><a href="#h6">6. Hafta</a><a href="#h7">7.
+                    Hafta</a><a href="#h8">8. Hafta</a><a href="#h9">9. Hafta</a><a href="#h10">10. Hafta</a><a
+                    href="#h11">11. Hafta</a><a href="#h12">12. Hafta</a><a href="#h13">13. Hafta</a><a href="#h14">14.
+                    Hafta</a></p>
+        </div>
+        <section class="hafta" id="h1">
+            <h2><span class="no">Hafta 1</span> CSS&#x27;e Giriş</h2>
+            <p class="hedef"><b>Kazanım:</b> CSS&#x27;in ne olduğunu, bir kuralın nasıl yazıldığını ve CSS&#x27;in
+                nereye yazıldığını öğrenir.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Her şeyden önce &quot;CSS nedir, nasıl yazılır&quot; bilinmeli.
+                Yazım kuralını bilmeyen kişi sonraki hiçbir özelliği doğru yazamaz.</p>
+            <ul>
+                <li><a href="moduller/m01-giris/giris.html#nedir">1) CSS Nedir?</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#kural">2) CSS Kuralı Nasıl Yazılır?</a> <small>(Modül
+                        1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#nereye">3) CSS Nereye Yazılır? (3 Yöntem)</a> <small>(Modül
+                        1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#yorum">4) CSS Yorum Satırı</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m02-temel/css.html#satir">11. CSS Nereye Yazılır?</a> <small>(Modül 2)</small>
+                </li>
+                <li><a href="moduller/m02-temel/css.html#yazim">13. CSS Yazım Kuralları</a> <small>(Modül 2)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h2">
+            <h2><span class="no">Hafta 2</span> Seçiciler Seçici derken Özellikleri uygulayacağımız etiketlere ulaşma
+                yolları</h2>
+            <p class="hedef"><b>Kazanım:</b> Etiket, class, id, grup, torun, çocuk seçicilerini ve :hover / :first-child
+                gibi pseudo-class&#x27;ları kullanır.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Her CSS kuralı bir seçiciyle başlar. Seçiciler erken öğrenilirse
+                sonraki konular çok daha rahat işlenir. Seçici Laboratuvarı ile pekiştirilir.</p>
+            <ul>
+                <li><a href="moduller/m01-giris/giris.html#lab">🧪 Laboratuvar</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#etiket">5) Etiket Seçici</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#class">6) Class Seçici (.)</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#id">7) id Seçici (#)</a> <small>(Modül 1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#grup">8) Grup Seçici (virgül)</a> <small>(Modül 1)</small>
+                </li>
+                <li><a href="moduller/m01-giris/giris.html#torun">9) Torun ve Çocuk Seçici</a> <small>(Modül 1)</small>
+                </li>
+                <li><a href="moduller/m01-giris/giris.html#pseudo">10) :hover, :first-child, :nth-child</a>
+                    <small>(Modül 1)</small>
+                </li>
+                <li><a href="moduller/m01-giris/giris.html#oncelik">13) Hangi Kural Geçerli? (Öncelik)</a> <small>(Modül
+                        1)</small></li>
+                <li><a href="moduller/m02-temel/css.html#sinif">10. class ve id: Seçiciler</a> <small>(Modül 2)</small>
+                </li>
+                <li><a href="moduller/m02-temel/css.html#hover">12. :hover: Fare Üzerine Gelince</a> <small>(Modül
+                        2)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h3">
+            <h2><span class="no">Hafta 3</span> Renk, Birim ve Yazı Hizası</h2>
+            <p class="hedef"><b>Kazanım:</b> Renk yazma yollarını (isim, hex, rgb, rgba), px/%/em birimlerini, color,
+                background-color ve text-align özelliklerini kullanır.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Sonucu hemen gözle görülen en kolay özellikler. </p>
+            <ul>
+                <li><a href="moduller/m01-giris/giris.html#renk">11) CSS&#x27;te Renk Yazma Yolları</a> <small>(Modül
+                        1)</small></li>
+                <li><a href="moduller/m01-giris/giris.html#birim">12) CSS Birimleri: px, %, em, vw</a> <small>(Modül
+                        1)</small></li>
+                <li><a href="moduller/m02-temel/css.html#renk">1. color: Yazı Rengi</a> <small>(Modül 2)</small></li>
+                <li><a href="moduller/m02-temel/css.html#arka">2. background-color: Arka Plan Rengi</a> <small>(Modül
+                        2)</small></li>
+                <li><a href="moduller/m02-temel/css.html#hiza">4. text-align: Yazı Hizası</a> <small>(Modül 2)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h4">
+            <h2><span class="no">Hafta 4</span> Yazı Biçimi</h2>
+            <p class="hedef"><b>Kazanım:</b> font-family, font-size, font-weight, font-style, font, text-decoration,
+                text-transform, letter-spacing, line-height özelliklerini kullanır.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Her sayfa metinden oluşur. Kutu konusuna geçmeden önce yazıyı
+                güzelleştirmek, sayfaların hemen daha düzgün görünmesini sağlar.</p>
+            <ul>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#font-family">10. font-family: Yazı Tipi</a> <small>(Modül
+                        4)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#font-size">11. font-size, font-weight, font-style</a>
+                    <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#font-kisa">12. font: Kısa Yazım</a> <small>(Modül
+                        4)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#text-dec">13. text-decoration ve text-transform</a>
+                    <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#text-spacing">14. text-indent, letter-spacing,
+                        word-spacing, line-height</a> <small>(Modül 4)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h5">
+            <h2><span class="no">Hafta 5</span> Kutu Modeli</h2>
+            <p class="hedef"><b>Kazanım:</b> width, height, margin, padding, border, border-radius ve 4-3-2-1 değerli
+                yazımları; box model (iç boşluk, dış boşluk) kavramını öğrenir.</p>
+            <p class="neden"><b>Neden bu sırada?</b> CSS&#x27;in kalbi kutu modelidir. Flex, grid, position ve float
+                gibi tüm yerleşim konuları kutuyu anlamaya dayanır.</p>
+            <ul>
+                <li><a href="moduller/m02-temel/css.html#boyut">3. width ve height: Genişlik ve Yükseklik</a>
+                    <small>(Modül 2)</small>
+                </li>
+                <li><a href="moduller/m02-temel/css.html#margin">5. margin: Dış Boşluk</a> <small>(Modül 2)</small></li>
+                <li><a href="moduller/m02-temel/css.html#padding">6. padding: İç Boşluk</a> <small>(Modül 2)</small>
+                </li>
+                <li><a href="moduller/m02-temel/css.html#border">7. border: Kenarlık</a> <small>(Modül 2)</small></li>
+                <li><a href="moduller/m02-temel/css.html#radius">8. border-radius: Köşe Yuvarlatma</a> <small>(Modül
+                        2)</small></li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#padding">7. padding (İç Boşluk): 4, 3, 2, 1 Değer</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#margin">8. margin (Dış Boşluk): 4, 3, 2, 1 Değer</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#boxmodel">9. Box Model: Kutu Modeli</a> <small>(Modül
+                        3)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h6">
+            <h2><span class="no">Hafta 6</span> Arka Plan</h2>
+            <p class="hedef"><b>Kazanım:</b> background-color, image, repeat, position, attachment, size, origin, clip
+                ve kısa yazım.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Kutu modeli bilindiğinde arka planın kutunun neresine çizildiği
+                (origin, clip) daha kolay anlaşılır.</p>
+            <ul>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-color">1. background-color: Arka Plan Rengi</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-image">2. background-image: Arka Plan Resmi</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-repeat">3. background-repeat: Tekrar</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-position">4. background-position: Konum</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-attachment">5. background-attachment: Sabitleme</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#bg-kisa">6. background: Kısa Yazım</a> <small>(Modül
+                        3)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#bg-size">1. background-size: Resim Boyutu</a>
+                    <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#bg-origin">2. background-origin: Resmin Başlangıç
+                        Noktası</a> <small>(Modül 4)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#bg-clip">3. background-clip: Arka Planın Kesileceği
+                        Alan</a> <small>(Modül 4)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h7">
+            <h2><span class="no">Hafta 7</span> Display ve Yaslama</h2>
+            <p class="hedef"><b>Kazanım:</b> display: block, inline, inline-block; float ve clear ile kutuları yan yana
+                dizme.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Elemanın block mu inline mı olduğu bilinmeden yerleşim yapılamaz.
+                Float, flex ve grid&#x27;in neden icat edildiğini anlamak için önce eski yöntem öğretilir.</p>
+            <ul>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#block">10. display: block (Blok)</a> <small>(Modül
+                        3)</small></li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#inline">11. display: inline (Satır İçi)</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#inline-block">12. display: inline-block (Satır İçi
+                        Blok)</a> <small>(Modül 3)</small></li>
+                <li><a href="moduller/m03-arkaplan-kutu/css2.html#menu">13. display Özeti ve Menü Uygulaması</a>
+                    <small>(Modül 3)</small>
+                </li>
+                <li><a href="moduller/m02-temel/css.html#float">9. float ve clear: Yaslama</a> <small>(Modül 2)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h8">
+            <h2><span class="no">Hafta 8</span> Gradient ve Gölge</h2>
+            <p class="hedef"><b>Kazanım:</b> linear, radial, conic gradient; box-shadow ve text-shadow.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Temel konular bittikten sonra görünümü güzelleştiren, eğlenceli
+                &quot;süs&quot; konuları. Öğrenciyi motive eder.</p>
+            <ul>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#grad-linear">4. linear-gradient: Doğrusal Renk Geçişi</a>
+                    <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#grad-radial">5. radial-gradient: Dairesel Renk Geçişi</a>
+                    <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#grad-conic">6. conic-gradient: Konik (Açısal) Renk
+                        Geçişi</a> <small>(Modül 4)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#box-shadow">7. box-shadow: Kutu Gölgesi</a> <small>(Modül
+                        4)</small></li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#text-shadow">15. text-shadow: Yazı Gölgesi</a>
+                    <small>(Modül 4)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h9">
+            <h2><span class="no">Hafta 9</span> Position ve Katman</h2>
+            <p class="hedef"><b>Kazanım:</b> static, relative, absolute, fixed, sticky; top/right/bottom/left; z-index
+                ve overflow.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Float&#x27;ın yetmediği yerlerde (resim üstüne yazı, rozet, sabit
+                menü) kutuları serbest yerleştirmek için. z-index, position gerektirir; overflow ise taşan kutuları
+                anlamak için buradan sonra öğretilir.</p>
+            <ul>
+                <li><a href="moduller/m05-position/position.html#lab">🧪 Laboratuvar</a> <small>(Modül 5)</small></li>
+                <li><a href="moduller/m05-position/position.html#static">1) position: static (Varsayılan)</a>
+                    <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m05-position/position.html#relative">2) position: relative</a> <small>(Modül
+                        5)</small></li>
+                <li><a href="moduller/m05-position/position.html#absolute">3) position: absolute</a> <small>(Modül
+                        5)</small></li>
+                <li><a href="moduller/m05-position/position.html#kose">4) Köşelere Yerleştirme ve Ortalama</a>
+                    <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m05-position/position.html#kenar">5) top, right, bottom, left Değerleri</a>
+                    <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m05-position/position.html#fixed">6) position: fixed</a> <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m05-position/position.html#sticky">7) position: sticky</a> <small>(Modül
+                        5)</small></li>
+                <li><a href="moduller/m05-position/position.html#zindex">8) z-index: Katman Sırası</a> <small>(Modül
+                        5)</small></li>
+                <li><a href="moduller/m05-position/position.html#resim">9) Uygulama: Resim Üzerine Yazı</a>
+                    <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m05-position/position.html#kart">10) Uygulama: Kapatma Düğmeli Kutu</a>
+                    <small>(Modül 5)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#overflow">8. overflow: Taşma</a> <small>(Modül 4)</small>
+                </li>
+                <li><a href="moduller/m04-yazi-efekt/css3.html#zindex">9. z-index: Katman Sırası</a> <small>(Modül
+                        4)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h10">
+            <h2><span class="no">Hafta 10</span> Flexbox</h2>
+            <p class="hedef"><b>Kazanım:</b> Kutuları tek yönde (satır ya da sütun) dizme, hizalama, dağıtma, büyütme.
+            </p>
+            <p class="neden"><b>Neden bu sırada?</b> Float ve position ile uğraşan öğrenci flex&#x27;in ne kadar kolay
+                olduğunu hemen fark eder. Flex tek yönlü olduğu için grid&#x27;den önce gelir.</p>
+            <ul>
+                <li><a href="moduller/m06-flex/css4.html#lab">🧪 Laboratuvar</a> <small>(Modül 6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#flex">1) display:flex - Flex Nedir?</a> <small>(Modül
+                        6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#direction">2) flex-direction - Yön</a> <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#justify">3) justify-content - Ana Eksende Hizalama</a>
+                    <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#align">4) align-items - Çapraz Eksende Hizalama</a>
+                    <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#wrap">5) flex-wrap - Satır Atlama</a> <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#content">6) align-content ve flex-flow</a> <small>(Modül
+                        6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#gap">7) gap - Kutular Arası Boşluk</a> <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#grow">8) flex-grow - Büyüme</a> <small>(Modül 6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#basis">9) flex-basis ve flex-shrink</a> <small>(Modül
+                        6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#kisa">10) flex - Kısa Yazım</a> <small>(Modül 6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#order">11) order ve align-self</a> <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#auto">12) margin:auto Sihri</a> <small>(Modül 6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#menu">13) Uygulama: Flex Menü</a> <small>(Modül 6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#galeri">14) Uygulama: Resim Galerisi</a> <small>(Modül
+                        6)</small></li>
+                <li><a href="moduller/m06-flex/css4.html#ortala">15) Uygulama: Tam Ortalama</a> <small>(Modül 6)</small>
+                </li>
+                <li><a href="moduller/m06-flex/css4.html#sayfa">16) Uygulama: Sayfa Düzeni</a> <small>(Modül 6)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h11">
+            <h2><span class="no">Hafta 11</span> Grid</h2>
+            <p class="hedef"><b>Kazanım:</b> Satır ve sütunlarla iki yönlü ızgara düzeni, hücre birleştirme, alan
+                isimleri.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Flex&#x27;ten sonra gelir çünkü hizalama özellikleri (justify,
+                align) benzerdir. Grid sayfa düzeni için en güçlü yöntemdir.</p>
+            <ul>
+                <li><a href="moduller/m07-grid/css5.html#lab">🧪 Laboratuvar</a> <small>(Modül 7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#grid">1) display:grid - Grid Nedir?</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#sutun">2) grid-template-columns - Sütunlar</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#satir">3) grid-template-rows - Satırlar</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#fill">4) repeat() ve minmax() - Duyarlı Izgara</a>
+                    <small>(Modül 7)</small>
+                </li>
+                <li><a href="moduller/m07-grid/css5.html#bosluk">5) gap - Hücreler Arası Boşluk</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#span">6) grid-column ve grid-row - Hücre Birleştirme</a>
+                    <small>(Modül 7)</small>
+                </li>
+                <li><a href="moduller/m07-grid/css5.html#alan">7) grid-template-areas ve grid-area - Alan İsimleri</a>
+                    <small>(Modül 7)</small>
+                </li>
+                <li><a href="moduller/m07-grid/css5.html#items">8) justify-items ve align-items - Hücre İçinde
+                        Hizalama</a> <small>(Modül 7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#content">9) justify-content ve align-content - Izgarayı
+                        Hizalama</a> <small>(Modül 7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#place">10) place-items, justify-self ve align-self</a>
+                    <small>(Modül 7)</small>
+                </li>
+                <li><a href="moduller/m07-grid/css5.html#auto">11) grid-auto-rows ve grid-auto-flow</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#galeri">12) Uygulama: Resim Galerisi</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#sayfa">13) Uygulama: Sayfa Düzeni</a> <small>(Modül 7)</small>
+                </li>
+                <li><a href="moduller/m07-grid/css5.html#takvim">14) Uygulama: Takvim (Aralık 2026)</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#ortala">15) Uygulama: En Kısa Ortalama</a> <small>(Modül
+                        7)</small></li>
+                <li><a href="moduller/m07-grid/css5.html#fark">16) Flex mi, Grid mi?</a> <small>(Modül 7)</small></li>
+            </ul>
+        </section>
+        <section class="hafta" id="h12">
+            <h2><span class="no">Hafta 12</span> Geçiş ve Animasyon</h2>
+            <p class="hedef"><b>Kazanım:</b> transition, transform, @keyframes, animation.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Sayfa yapısı tamamlandıktan sonra hareket katılır. Hover bilgisi
+                zaten bu iş için hazırlık olmuştur.</p>
+            <ul>
+                <li><a href="moduller/m08-animasyon/animasyon.html#lab">🧪 Laboratuvar</a> <small>(Modül 8)</small></li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#transition">1) transition: Yumuşak Geçiş</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#duration">2) transition-duration: Süre</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#timing">3) transition-timing-function: Hız Eğrisi</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#delay">4) transition-delay: Gecikme</a> <small>(Modül
+                        8)</small></li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#translate">5) transform: translate (Taşıma)</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#rotate">6) transform: rotate, scale, skew</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#keyframes">7) @keyframes ve animation</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#tekrar">8) animation-iteration-count ve
+                        animation-direction</a> <small>(Modül 8)</small></li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#kisa">9) animation: Kısa Yazım</a> <small>(Modül
+                        8)</small></li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#zoom">10) Uygulama: Resme Yaklaşma Efekti</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#buton">11) Uygulama: Havada Duran Buton</a>
+                    <small>(Modül 8)</small>
+                </li>
+                <li><a href="moduller/m08-animasyon/animasyon.html#yukle">12) Uygulama: Dönen Yükleniyor Simgesi</a>
+                    <small>(Modül 8)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h13">
+            <h2><span class="no">Hafta 13</span> Duyarlı Tasarım</h2>
+            <p class="hedef"><b>Kazanım:</b> viewport, @media, esnek ölçüler, mobil öncelikli yaklaşım.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Flex ve grid bilindiğinde duyarlı tasarım çok daha kolaydır. Bu
+                yüzden en sona yakın öğretilir.</p>
+            <ul>
+                <li><a href="moduller/m09-duyarli/duyarli.html#lab">🧪 Laboratuvar</a> <small>(Modül 9)</small></li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#viewport">1) Viewport: Telefona &quot;Ekran Genişliği
+                        Kadar Ol&quot; De</a> <small>(Modül 9)</small></li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#esnek">2) Esnek Ölçüler: %, max-width</a> <small>(Modül
+                        9)</small></li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#media">3) @media: Ekran Genişliğine Göre Kural</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#minmax">4) min-width, max-width ve Aralık</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#menu">5) Menü: Yan Yana mı, Alt Alta mı?</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#sutun">6) Sütunlar: 3 Yan Yana, Tablet 2, Telefon 1</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#gizle">7) Gizle ve Göster: display: none</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#yazi">8) Yazı ve Boşluk Boyutunu Küçültme</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#flex">9) Flex ile Duyarlı Düzen (Media
+                        Query&#x27;siz)</a> <small>(Modül 9)</small></li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#grid">10) Grid ile Duyarlı Galeri</a> <small>(Modül
+                        9)</small></li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#mobil">11) Mobil Öncelikli Yaklaşım (min-width)</a>
+                    <small>(Modül 9)</small>
+                </li>
+                <li><a href="moduller/m09-duyarli/duyarli.html#uyg">12) Uygulama: Duyarlı Sayfa İskeleti</a>
+                    <small>(Modül 9)</small>
+                </li>
+            </ul>
+        </section>
+        <section class="hafta" id="h14">
+            <h2><span class="no">Hafta 14</span> Proje ve Sınav</h2>
+            <p class="hedef"><b>Kazanım:</b> Öğrendiklerini tekrar eder: sorulu CSS çalışması, uygulama sayfaları ve
+                karışık online sınav.</p>
+            <p class="neden"><b>Neden bu sırada?</b> Tüm konular pekiştirilir ve ölçülür.</p>
+            <ul>
+                <li><a href="moduller/m10-projeler/fatih/fatih-ogrenci.html">Proje 1: Fatih Sultan Mehmet Sayfası
+                        (öğrenci, soruları çöz)</a></li>
+                <li><a href="moduller/m10-projeler/fatih/fatih.html">Proje 1: Fatih Sultan Mehmet Sayfası (cevaplı)</a>
+                </li>
+                <li><a href="moduller/m10-projeler/manco/manco.html">Proje 2: Barış Manço Sayfası (float düzeni)</a>
+                </li>
+                <li><a href="moduller/m10-projeler/sinav/css-sinavi.html">Sınav: Karışık CSS Online Sınavı</a></li>
+            </ul>
+        </section>
+    </div>
+</body>
+
+</html>

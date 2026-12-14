@@ -1,0 +1,6 @@
+CSS AKADEMI
+Baslamak icin index.html dosyasini cift tikla (internet gerekmez; sinavdaki yazi tipi icin internet olursa guzel gorunur).
+index.html : Sol menuden butun modullere ulasilir. Sagda ders sayfasi acilir.
+plan.html  : 14 haftalik ders plani. Her konu ilgili bolume baglidir.
+moduller/  : Her modul tek basina da calisir (ornegin moduller/m06-flex/css4.html).
+Laboratuvarli moduller: 1 (secici), 5 (position), 6 (flex), 7 (grid), 8 (animasyon), 9 (duyarli).
